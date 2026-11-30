@@ -36,6 +36,8 @@ Atrament can display custom data (inventory, character stats, etc.) as an overla
 
 First, you need to define an overlay function, which has to generate text content. Then, assign it to the `[button]` tag. If the first line of the function is a `[title]Overlay Title[/title]` tag, this title will be displayed in the toolbar.
 
+The first line of the function can also contain an `[overlay]` tag with overlay options. Currently, `class` option is supported, which adds CSS classes to the overlay container: `[overlay class="inventory dark"]`. The `[overlay]` tag can be combined with the `[title]` tag in the same line.
+
 Example of the toolbar with overlays:
 ```
 # toolbar: game_toolbar

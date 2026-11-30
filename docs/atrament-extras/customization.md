@@ -130,3 +130,17 @@ export default {
 ### Removing fonts
 
 To remove a font from the application, delete the font folder from `resources/fonts`.
+
+
+## Settings screen
+
+The layout of the settings screen can be defined in the `atrament.config.json` using `settings` parameter. Strings are settings elements (`fullscreen`, `animation`, `sound`, `font`, `text`, `theme`), objects are collapsible groups with a `title` (translation key or text) and a list of `items`. Unknown elements are ignored. If not set, the default layout is used:
+
+```
+"settings": [
+  "fullscreen",
+  "animation",
+  "sound",
+  { "title": "settings.appearance", "items": [ "font", "text", "theme" ] }
+]
+```
