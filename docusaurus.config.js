@@ -89,8 +89,7 @@ const config = {
             label: 'About',
           },
           {
-            type: 'doc',
-            docId: 'made-with-atrament',
+            to: '/made-with-atrament/',
             position: 'left',
             label: 'Games',
           },
