@@ -31,6 +31,7 @@ The `[picture]` tag supports the following attributes:
 | `width=50%` | Set picture width. The height will be adjusted to retain image proportions. |
 | `leftmargin=0.5em` | Set left image margin. |
 | `rightmargin=0.5em` | Set right image margin. |
+| `alt="Text description"` | Text description of the picture for screen readers. |
 
 ```c
 [picture width=50% leftmargin=0.5em]images/forest.jpg[/picture]

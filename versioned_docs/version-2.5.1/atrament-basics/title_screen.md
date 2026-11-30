@@ -12,7 +12,10 @@ It is defined by the following global tags:
 # title: Game Title
 # author: Author's name
 # cover: images/game_cover.jpg
+# cover_alt: Text description of cover image (optional)
 ```
+
+If game title or author's name need to have multiple lines, use `:::` as line break.
 
 You can change the order of these items, or remove them completely, with the `#title_screen_layout` global tag:
 

@@ -65,8 +65,37 @@ Executable files for all platforms will be in the `build/standalone` folder. The
 Atrament uses [Docker](https://www.docker.com/) for Android build. [Install Docker](https://www.docker.com/get-started/) for your platform before proceeding.
 :::
 
+Before building an Android application, add this configuration section to the `atrament.config.json` and edit it:
 
-To build Android packages, run this command in the terminal:
+```
+"platform": {
+  "android": {
+    "id": "game.application.id",
+    "name": "Game Name",
+    "description": "Game Description",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "email": "your.email@example.com",
+    "website": "https://your.website/"
+  }
+}
+```
+| Attribute | Required | Description |
+| :-------- | :------- | :---------- |
+| `id` | ✓ | Application identifier in a reverse-DNS format. |
+| `name` | ✓ | Application display name. |
+| `description` | ✓ | Application description. |
+| `version` | ✓ | Version number in major-minor-patch notation. |
+| `author` | ✓ | Author name or organization. |
+| `email` | ✓ | Email of the author. |
+| `website` | ✓ | Website of the author. |
+| `orientation` | | Sets default screen orientation. Can be `default`, `portrait`, or `landscape`. |
+| `debug` | | If set to `true`, debug version of the application will be built. |
+| `icon` | | Sets icon for the application. Path to file should be relative to the web app folder. Default value is `pwa-512x512.png` |
+| `splash-icon` | | Sets icon for the splash screen. Path to file should be relative to the web app folder. If not set, value from the `icon` parameter is used. |
+| `text-zoom` | | Sets text zoom percent value for Cordova webview. If set to `auto`, system-wide text zoom is used. Default value is `100`. |
+
+When the configuration is set, start Docker and run this command in the terminal:
 
 ```
 npm run build-android
@@ -76,5 +105,8 @@ npm run build-android
 Android build requires internet access to download [atrament-android-builder](https://hub.docker.com/r/frenzytechnix/atrament-android-builder) Docker image (on first start) and Android build toolchain.
 :::
 
-
 Standalone APK package and Play Market AAB bundle will be in the `build/android` folder.
+
+:::warning
+Signing keystore for your app `atrament_app.keystore` is stored in the `build/.cache_android_build` folder. Do not remove this folder if you intend to update the app on Play Store!
+:::

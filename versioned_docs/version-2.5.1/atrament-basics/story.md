@@ -12,8 +12,14 @@ Atrament outputs scenes in the middle of the screen. You can change scene alignm
 
 ```
 # scenes_align: center
-``` 
+```
 
+You can change current scene alignment with knot tag `#SCENE_ALIGN`. It is applied to the current scene only.
+
+```
+# SCENE_ALIGN: top
+This scene text will be aligned to the top.
+```
 
 ### Scene behavior
 
