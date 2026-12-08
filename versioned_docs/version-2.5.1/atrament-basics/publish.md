@@ -101,11 +101,11 @@ When the configuration is set, start Docker and run this command in the terminal
 npm run build-android
 ```
 
+Standalone APK package and Play Market AAB bundle will be in the `build/android` folder.
+
 :::warning
 Android build requires internet access to download [atrament-android-builder](https://hub.docker.com/r/frenzytechnix/atrament-android-builder) Docker image (on first start) and Android build toolchain.
 :::
-
-Standalone APK package and Play Market AAB bundle will be in the `build/android` folder.
 
 :::warning
 Signing keystore for your app `atrament_app.keystore` is stored in the `build/.cache_android_build` folder. Do not remove this folder if you intend to update the app on Play Store!

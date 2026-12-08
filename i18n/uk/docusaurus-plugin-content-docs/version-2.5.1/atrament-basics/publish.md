@@ -97,11 +97,11 @@ npm run build-standalone
 npm run build-android
 ```
 
+Після завершення зборки, в каталозі `build/android` будуть два файли - універсальний APK-пакет та AAB-пакет для Play Market.
+
 :::warning
 Збірка для Android потребує доступу в інтернет для завантаження образу [atrament-android-builder](https://hub.docker.com/r/frenzytechnix/atrament-android-builder) (при першому запуску) та інструментарію зборки Android.
 :::
-
-Після завершення зборки, в каталозі `build/android` будуть два файли - універсальний APK-пакет та AAB-пакет для Play Market.
 
 :::warning
 Ключі для підпису вашого застосунку (файл `atrament_app.keystore`) зберігаються в каталозі `build/.cache_android_build`. Не видаляйте цей каталог, якщо плануєте оновлювати застосунок в Play Store!
