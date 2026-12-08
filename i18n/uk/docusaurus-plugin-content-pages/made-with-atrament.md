@@ -14,8 +14,9 @@ title: Ігри на Атраменті
 * [Love is Like Sinking Into a Pinpoint Black Hole](https://aweichenlaub.itch.io/love-is-like-sinking-into-a-pinpoint-black-hole)
 * [The Loop](https://wolfrug.itch.io/the-loop-gmtk-2025)
 * [Martingale](https://sachone.itch.io/martingale)
-* [Sun Runners](https://jon-keevy.itch.io/sunrunners-0-2)
 * [Taħt il-Mewġ](https://ghargremxul.itch.io/taht-il-mewg)
+* [True Destination Story](https://maziminds.itch.io/true-destination-story)
+* [До заходу](https://hronostranger.itch.io/before-the-sunset)
 * [Дороги не варті назв](https://technix.itch.io/roads-not-worthy-of-names)
 * [Тінь над Ріверкроссом](https://technix.itch.io/shadow-over-rivercross)
 
